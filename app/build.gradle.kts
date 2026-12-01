@@ -22,9 +22,9 @@ android {
 
     buildTypes {
         release {
+            // Sin optimización: al "encoger" el código la app se cerraba al abrirse
             optimization {
-                enable = true
-                packageScope = setOf("androidx.**", "kotlin.**", "kotlinx.**")
+                enable = false
             }
         }
     }
