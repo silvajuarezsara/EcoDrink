@@ -1,6 +1,10 @@
 package com.example.ecodrink.ui.navigation
 
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.navigation.NavHostController
 import androidx.navigation.compose.NavHost
@@ -34,6 +38,9 @@ fun EcoDrinkNavHost(
     onCambiarTema: (EcoTema) -> Unit,
     modifier: Modifier = Modifier
 ) {
+    // Nombre de quien inició sesión, para saludarla en Inicio
+    var nombreUsuario by rememberSaveable { mutableStateOf("") }
+
     NavHost(
         navController = navController,
         startDestination = Pantalla.Bienvenida.name,
@@ -44,7 +51,8 @@ fun EcoDrinkNavHost(
         }
         composable(route = Pantalla.Login.name) {
             LoginScreen(
-                onEntrar = {
+                onEntrar = { nombre ->
+                    nombreUsuario = nombre
                     navController.navigate(Pantalla.Inicio.name) {
                         // Al entrar ya no se puede regresar al login con el botón de atrás
                         popUpTo(Pantalla.Bienvenida.name) { inclusive = true }
@@ -54,6 +62,7 @@ fun EcoDrinkNavHost(
         }
         composable(route = Pantalla.Inicio.name) {
             InicioScreen(
+                nombreUsuario = nombreUsuario,
                 esTableta = esTableta,
                 tema = tema,
                 onCambiarTema = onCambiarTema,

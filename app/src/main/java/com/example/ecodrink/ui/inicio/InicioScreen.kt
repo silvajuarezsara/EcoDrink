@@ -49,6 +49,7 @@ import com.example.ecodrink.ui.theme.EstiloTarjeta
 
 @Composable
 fun InicioScreen(
+    nombreUsuario: String,
     esTableta: Boolean,
     tema: EcoTema,
     onCambiarTema: (EcoTema) -> Unit,
@@ -68,15 +69,16 @@ fun InicioScreen(
     }
 
     if (esTableta) {
-        InicioTableta(uiState, onBotonTema, onBotonAccesibilidad, onAnadirProduccion, modifier)
+        InicioTableta(uiState, nombreUsuario, onBotonTema, onBotonAccesibilidad, onAnadirProduccion, modifier)
     } else {
-        InicioCelular(uiState, onBotonTema, onBotonAccesibilidad, onAnadirProduccion, modifier)
+        InicioCelular(uiState, nombreUsuario, onBotonTema, onBotonAccesibilidad, onAnadirProduccion, modifier)
     }
 }
 
 @Composable
 private fun InicioCelular(
     uiState: InicioUiState,
+    nombreUsuario: String,
     onBotonTema: () -> Unit,
     onBotonAccesibilidad: () -> Unit,
     onAnadirProduccion: () -> Unit,
@@ -91,7 +93,7 @@ private fun InicioCelular(
     ) {
         BotonesTema(onBotonTema, onBotonAccesibilidad, Modifier.padding(top = 24.dp))
         Spacer(modifier = Modifier.height(24.dp))
-        Saludo()
+        Saludo(nombreUsuario)
         Spacer(modifier = Modifier.height(20.dp))
         TarjetaImpacto(
             residuosHoy = uiState.residuosHoy,
@@ -111,6 +113,7 @@ private fun InicioCelular(
 @Composable
 private fun InicioTableta(
     uiState: InicioUiState,
+    nombreUsuario: String,
     onBotonTema: () -> Unit,
     onBotonAccesibilidad: () -> Unit,
     onAnadirProduccion: () -> Unit,
@@ -125,7 +128,7 @@ private fun InicioTableta(
             .padding(horizontal = 48.dp, vertical = 24.dp)
     ) {
         Row(verticalAlignment = Alignment.CenterVertically) {
-            Saludo(modifier = Modifier.weight(1f))
+            Saludo(nombreUsuario, modifier = Modifier.weight(1f))
             BotonesTema(onBotonTema, onBotonAccesibilidad)
         }
         Spacer(modifier = Modifier.height(24.dp))
@@ -186,7 +189,7 @@ private fun BotonesTema(
 }
 
 @Composable
-private fun Saludo(modifier: Modifier = Modifier) {
+private fun Saludo(nombre: String, modifier: Modifier = Modifier) {
     val colores = EcoTheme.colores
     Text(
         text = buildAnnotatedString {
@@ -195,7 +198,7 @@ private fun Saludo(modifier: Modifier = Modifier) {
                 append(" ")
             }
             withStyle(SpanStyle(fontWeight = FontWeight.SemiBold, color = colores.usuarioDestacado)) {
-                append(stringResource(R.string.nombre_saludo))
+                append(nombre)
             }
             withStyle(SpanStyle(fontStyle = FontStyle.Italic, color = colores.saludo)) {
                 append("!")

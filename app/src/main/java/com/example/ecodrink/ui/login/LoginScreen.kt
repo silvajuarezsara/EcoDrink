@@ -46,13 +46,20 @@ import com.example.ecodrink.ui.theme.EcoDrinkTheme
 import com.example.ecodrink.ui.theme.ForestGreen
 import com.example.ecodrink.ui.theme.Rojo
 
-// El usuario fijo para entrar a la app
-private const val USUARIO_VALIDO = "blanca"
+// Usuarios que pueden entrar y el nombre con el que se les saluda
+private val USUARIOS = mapOf(
+    "blanca" to "Blanca",
+    "sara" to "Sara",
+    "caro" to "Caro",
+    "keyla" to "Keyla",
+    "azul" to "Azul",
+    "rocio" to "Rocío"
+)
 private const val CONTRASENA_VALIDA = "eco123"
 
 @Composable
 fun LoginScreen(
-    onEntrar: () -> Unit,
+    onEntrar: (String) -> Unit,
     modifier: Modifier = Modifier
 ) {
     var usuario by rememberSaveable { mutableStateOf("") }
@@ -116,8 +123,9 @@ fun LoginScreen(
             colorFondo = ForestGreen,
             colorTexto = Cream,
             onClick = {
-                if (usuario.trim() == USUARIO_VALIDO && contrasena == CONTRASENA_VALIDA) {
-                    onEntrar()
+                val nombre = USUARIOS[usuario.trim().lowercase()]
+                if (nombre != null && contrasena == CONTRASENA_VALIDA) {
+                    onEntrar(nombre)
                 } else {
                     hayError = true
                 }
