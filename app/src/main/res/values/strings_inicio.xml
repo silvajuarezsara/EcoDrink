@@ -1,0 +1,10 @@
+<resources>
+    <!-- Bloque grande de Inicio -->
+    <string name="residuos_de_hoy">Residuos de hoy</string>
+    <string name="limite_recomendado">Límite recomendado</string>
+    <string name="ideal_menos_10">Ideal: menos de 10 Kg</string>
+    <!-- Tarjeta de composta en Inicio -->
+    <string name="composta_estimada">Composta\nestimada</string>
+    <!-- Nombre que aparece en el saludo de Inicio -->
+    <string name="nombre_saludo">Blanca</string>
+</resources>

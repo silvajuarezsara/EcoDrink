@@ -1,0 +1,14 @@
+<resources>
+    <!-- Lista de lotes en Reportes (para borrar) -->
+    <string name="lista_lotes">Lotes</string>
+    <string name="sin_lotes">Todavía no hay lotes registrados</string>
+    <string name="estado_aceptable">Aceptable</string>
+    <string name="estado_excesiva">Excesiva</string>
+    <string name="estado_inconsistente">Inconsistente</string>
+    <string name="merma_porcentaje">Merma: %1$s%%</string>
+    <string name="borrar_lote">Borrar lote de %1$s</string>
+    <string name="confirmar_borrar_titulo">¿Borrar este lote?</string>
+    <string name="confirmar_borrar_texto">Se borrará el lote de %1$s del %2$s. Esto no se puede deshacer.</string>
+    <string name="borrar">Borrar</string>
+    <string name="cancelar">Cancelar</string>
+</resources>

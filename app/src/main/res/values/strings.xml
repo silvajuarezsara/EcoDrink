@@ -1,3 +1,81 @@
 <resources>
     <string name="app_name">EcoDrink</string>
+
+    <!-- Bienvenida y login -->
+    <string name="iniciar">INICIAR</string>
+    <string name="usuario">USUARIO</string>
+    <string name="contrasena">CONTRASEÑA</string>
+    <string name="error_login">Usuario o contraseña incorrectos</string>
+    <string name="logo_descripcion">Logo de EcoDrink</string>
+
+    <!-- Inicio -->
+    <string name="hola_de_nuevo">Hola de nuevo</string>
+    <string name="nombre_usuario">Usuario 1</string>
+    <string name="impacto_de_hoy">Impacto de hoy</string>
+    <string name="residuos_aprovechados">Residuos aprovechados</string>
+    <string name="meta_diaria">Meta diaria: 10Kg</string>
+    <string name="resumen_del_dia">Resumen del día</string>
+    <string name="inventario">Inventario</string>
+    <string name="merma">Merma</string>
+    <string name="composta">Composta</string>
+    <string name="anadir_produccion">Añadir producción</string>
+    <string name="cambiar_tema">Cambiar entre tema claro y oscuro</string>
+    <string name="alto_contraste">Activar o desactivar alto contraste</string>
+
+    <!-- Barra de navegación -->
+    <string name="reportes">Reportes</string>
+    <string name="inicio">Inicio</string>
+
+    <!-- Nuevo lote -->
+    <string name="nuevo_lote">NUEVO LOTE</string>
+    <string name="regresar">Regresar</string>
+    <string name="cantidad_insumo">Cantidad de Insumo</string>
+    <string name="cantidad_producida">Cantidad Producida</string>
+    <string name="total_residuos">Total de Residuos</string>
+    <string name="kg">kg</string>
+    <string name="ingresar">INGRESAR</string>
+    <string name="fruta_seleccionada">%1$s, seleccionada</string>
+    <string name="elige_fruta">Elige una fruta</string>
+    <string name="error_campo_vacio">Escribe una cantidad</string>
+    <string name="error_numero">Escribe solo números, por ejemplo 12.5</string>
+    <string name="error_insumo_cero">El insumo debe ser mayor a 0</string>
+    <string name="merma_aceptable">MERMA\nACEPTABLE</string>
+    <string name="merma_excesiva">MERMA\nEXCESIVA</string>
+    <string name="lote_inconsistente">LOTE\nINCONSISTENTE</string>
+    <string name="ok">OK</string>
+
+    <!-- Reportes -->
+    <string name="reportes_titulo">Reportes EcoDrink</string>
+    <string name="resumen_produccion">Resumen de producción</string>
+    <string name="insumo_total">Insumo Total</string>
+    <string name="produccion">Producción</string>
+    <string name="residuos">Residuos</string>
+    <string name="lotes_registrados">Lotes Registrados</string>
+    <string name="merma_promedio">Merma Promedio</string>
+    <string name="maxima_permitida">Máxima permitida: 10%</string>
+    <string name="estado_lotes">Estado de Lotes</string>
+    <string name="aceptables">Aceptables</string>
+    <string name="merma_excesiva_corto">Merma Excesiva</string>
+    <string name="inconsistencias">Inconsistencias</string>
+
+    <!-- Inventario -->
+    <string name="inventario_titulo">Inventario EcoDrink</string>
+    <string name="existencias_totales">Existencias Totales</string>
+    <string name="frutas_registradas">Frutas Registradas</string>
+
+    <!-- Frutas -->
+    <string name="platano">Plátano</string>
+    <string name="manzana">Manzana</string>
+    <string name="mango">Mango</string>
+    <string name="sandia">Sandía</string>
+    <string name="naranja">Naranja</string>
+    <string name="uva">Uva</string>
+    <string name="limon">Limón</string>
+    <string name="pera">Pera</string>
+
+    <!-- Notificaciones -->
+    <string name="canal_nombre">Alertas de merma</string>
+    <string name="canal_descripcion">Avisa cuando se registra un lote con merma excesiva</string>
+    <string name="notificacion_titulo">⚠️ Merma excesiva</string>
+    <string name="notificacion_texto">El lote de %1$s tuvo %2$s%% de merma (máximo 10%%)</string>
 </resources>
